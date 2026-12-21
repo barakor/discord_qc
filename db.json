@@ -75,6 +75,21 @@
       "objective": 5.993484179178874,
       "tdm_2v2": 1.3021767
     },
+    "91346559123341312": {
+      "quake_name": "Cixxywuffie",
+      "killing": 2.0,
+      "ranked_duel": 2.0,
+      "tdm": 2.0,
+      "sacrifice_tournament": 2.0,
+      "instagib": 2.0,
+      "slipgate": 2.0,
+      "duel": 2.0,
+      "ctf": 2.0,
+      "ffa": 2.0,
+      "sacrifice": 2.0,
+      "objective": 2.0,
+      "tdm_2v2": 2.0
+    },
     "93030473302822912": {
       "quake_name": "phaze",
       "killing": 8.0,
