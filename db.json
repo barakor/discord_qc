@@ -2175,6 +2175,21 @@
       "objective": 6.0,
       "tdm_2v2": 6.0
     },
+    "313030329612894210": {
+      "quake_name": "VilmarCrx",
+      "killing": 0.2,
+      "ranked_duel": 0.2,
+      "tdm": 0.2,
+      "sacrifice_tournament": 0.2,
+      "instagib": 0.2,
+      "slipgate": 0.2,
+      "duel": 0.2,
+      "ctf": 0.2,
+      "ffa": 0.2,
+      "sacrifice": 0.2,
+      "objective": 0.2,
+      "tdm_2v2": 0.2
+    },
     "314077439481348096": {
       "quake_name": "neovirus",
       "killing": 3.2786901593208313,
